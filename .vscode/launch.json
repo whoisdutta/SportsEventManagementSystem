@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "App",
+      "request": "launch",
+      "mainClass": "App",
+      "projectName": "SportsEventManagementSystem_63788be8"
+    },
+    {
+      "type": "java",
+      "name": "Run SportsEventManagementSystem",
+      "request": "launch",
+      "mainClass": "app.MainApp",
+      "classPaths": [
+        "bin",
+        "lib/ojdbc11.jar"
+      ],
+      "vmArgs": "--module-path \"C:\\JavaFX\\javafx-sdk-17.0.18\\lib\" --add-modules javafx.controls",
+      "preLaunchTask": "Compile JavaFX Project"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compile JavaFX Project",
+      "type": "shell",
+      "command": "javac",
+      "args": [
+        "--module-path",
+        "C:\\JavaFX\\javafx-sdk-17.0.18\\lib",
+        "--add-modules",
+        "javafx.controls",
+        "-cp",
+        "lib\\ojdbc11.jar",
+        "-d",
+        "bin",
+        "src\\app\\MainApp.java",
+        "src\\db\\DBConnection.java",
+        "src\\ui\\Dashboard.java",
+        "src\\ui\\StudentForm.java"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$javac"]
+    }
+  ]
+}
