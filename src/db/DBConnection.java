@@ -11,9 +11,9 @@ import java.sql.SQLException;
  */
 public class DBConnection {
 
-    private static final String URL      = "jdbc:oracle:thin:@localhost:1521/XEPDB1";
-    private static final String USERNAME = "whoisdutta";
-    private static final String PASSWORD = "whoisdutta";
+    private static final String URL      = System.getenv().getOrDefault("DB_URL", "jdbc:oracle:thin:@localhost:1521/XEPDB1");
+    private static final String USERNAME = System.getenv().getOrDefault("DB_USER", "your_username");
+    private static final String PASSWORD = System.getenv().getOrDefault("DB_PASSWORD", "your_password");
 
     private static Connection connection = null;
 
